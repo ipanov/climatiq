@@ -11,17 +11,29 @@ the air purifier for IAQ management (post-cleaning PM2.5 boost).
 
 ## Installation (HACS Required)
 
-This is NOT a built-in HA integration. Install via HACS:
+This is NOT a built-in HA integration. Install via HACS if you are on Home Assistant <2026.11:
 
 ### 1. Install HACS (if not already installed)
 
-Follow https://www.hacs.xyz/docs/use/download/download/
+If you are on 2026.11 or higher, you can safely skip this step. If you are below 2026.11, then follow <https://www.hacs.xyz/docs/use/download/download/>.
 
 ### 2. Install Xiaomi Miot Auto
 
+#### Home Assistant 2026.11 or higher
+
+1. Open **Settings** in the sidebar
+2. Click **Marketplace**
+3. Click **Browse** _(in the top)_
+4. Search for **Xiaomi Miot**
+5. Click **Xiaomi Miot**
+6. Click **Install**
+7. If you have a repair pending, then apply it. You _might_ have to restart Home Assistant in order to resolve it.
+
+#### Home Assistant 2026.10 or lower
+
 1. Open **HACS** in HA sidebar
 2. Click **Integrations**
-3. Search for **Xiaomi Miot Auto**
+3. Search for **Xiaomi Miot**
 4. Click **Download** and restart Home Assistant
 5. Repository: https://github.com/al-one/hass-xiaomi-miot
 
